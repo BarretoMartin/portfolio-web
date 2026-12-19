@@ -5,6 +5,7 @@ import { SectionHeader } from './SectionHeader'
 
 const CATEGORIES: ProjectCategory[] = [
   'Todos',
+  'Desarrollo Web',
   'Desarrollo .NET',
   'Bases de Datos',
   'Sistemas & Compiladores',

@@ -55,13 +55,6 @@ export function ContactSection() {
                 <ArrowUpRight className="h-4 w-4" />
               </a>
 
-              <a
-                href={`mailto:${PROFILE.email}`}
-                className="inline-flex items-center gap-2 rounded-xl border border-[#222e26] bg-[#171f1a] px-4 py-3 text-sm font-medium text-[#f3f6f4] transition-colors hover:border-[#10b981]/50 hover:text-[#10b981]"
-              >
-                <span>App de correo</span>
-              </a>
-
               <button
                 type="button"
                 onClick={() => handleCopy(PROFILE.email, 'email')}

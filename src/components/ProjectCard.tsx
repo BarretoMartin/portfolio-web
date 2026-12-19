@@ -74,18 +74,20 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
           ))}
         </div>
 
-        <div className="mt-4 flex items-center justify-between">
-          <a
-            href={project.githubUrl}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-2 text-sm font-semibold text-[#f3f6f4] transition-colors hover:text-[#10b981]"
-          >
-            <GitHubIcon className="h-4 w-4" />
-            <span>Ver código en GitHub</span>
-            <ArrowUpRight className="h-4 w-4 text-[#9ca8a0] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#10b981]" />
-          </a>
-        </div>
+        {project.githubUrl && (
+          <div className="mt-4 flex items-center justify-between">
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 text-sm font-semibold text-[#f3f6f4] transition-colors hover:text-[#10b981]"
+            >
+              <GitHubIcon className="h-4 w-4" />
+              <span>Ver código en GitHub</span>
+              <ArrowUpRight className="h-4 w-4 text-[#9ca8a0] transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#10b981]" />
+            </a>
+          </div>
+        )}
       </div>
     </motion.article>
   )

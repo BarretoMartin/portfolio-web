@@ -1,14 +1,10 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import { Download, Menu, X } from 'lucide-react'
+import { Menu, X } from 'lucide-react'
 import { NAV_ITEMS, PROFILE } from '../data/projects'
 
 export function Navbar() {
   const [mobileOpen, setMobileOpen] = useState(false)
-
-  const handleDownloadCV = () => {
-    window.print()
-  }
 
   return (
     <header className="sticky top-0 z-50 border-b border-[#222e26] bg-[#0c100d]/85 backdrop-blur-md">
@@ -44,15 +40,6 @@ export function Navbar() {
 
         {/* Acciones */}
         <div className="flex items-center gap-2.5">
-          <button
-            type="button"
-            onClick={handleDownloadCV}
-            className="inline-flex items-center gap-2 rounded-xl bg-[#10b981] px-4 py-2 text-xs font-semibold text-[#0c100d] transition-colors hover:bg-[#34d399] sm:text-sm"
-          >
-            <Download className="h-4 w-4" />
-            <span>Descargar CV</span>
-          </button>
-
           <button
             type="button"
             onClick={() => setMobileOpen((prev) => !prev)}

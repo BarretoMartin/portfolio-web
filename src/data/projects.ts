@@ -1,5 +1,6 @@
 export type ProjectCategory =
   | 'Todos'
+  | 'Desarrollo Web'
   | 'Desarrollo .NET'
   | 'Bases de Datos'
   | 'Sistemas & Compiladores'
@@ -13,7 +14,7 @@ export interface Project {
   problem: string
   solution: string
   technologies: string[]
-  githubUrl: string
+  githubUrl?: string
   demoUrl?: string
 }
 
@@ -46,7 +47,7 @@ export const PROFILE = {
   role: 'Estudiante de Ingeniería en Sistemas de Información (4to Año - UTN)',
   secondaryRole: 'Técnico Mecánico Electricista',
   executiveSummary:
-    'Estudiante avanzado de Ingeniería en Sistemas de Información enfocado en el desarrollo backend, el diseño de arquitecturas mantenibles con .NET y la optimización de bases de datos relacionales. Combino rigor analítico en fundamentos de computación con experiencia práctica en entornos técnicos, atención al cliente y procesos productivos.',
+    'Estudiante avanzado de Ingeniería en Sistemas de Información (4.° año, UTN) y Técnico Mecánico Electricista, enfocado en el desarrollo de software, el diseño de arquitecturas mantenibles y la gestión de bases de datos relacionales. Cuento con experiencia práctica en la creación y mejora de aplicaciones web y sistemas a medida combinando fundamentos sólidos de computación con criterio técnico, atención al cliente y visión de procesos productivos.',
   location: 'Entre Ríos, Argentina',
   email: 'barretomartin4633@gmail.com',
   phone: '(+54) 3455-404227',
@@ -117,6 +118,19 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
 
 export const PROJECTS: Project[] = [
   {
+    id: 'metalurgica-barreto-web',
+    domain: 'Desarrollo Web · Frontend',
+    title: 'Metalúrgica Barreto — Sitio Web Corporativo',
+    category: 'Desarrollo Web',
+    year: '2026',
+    problem:
+      'Un taller metalúrgico familiar necesitaba presencia digital profesional para exhibir sus servicios (estructuras metálicas residenciales, zinguería, corte láser y extractores eólicos) y recibir consultas de presupuesto de forma directa desde celulares y escritorio.',
+    solution:
+      'Diseño y desarrollo de una landing page responsiva con arquitectura Bento Grid, optimización SEO/Open Graph, animaciones suaves en scroll, mapa embebido de Google Maps y formulario de contacto asíncrono integrado con Web3Forms y notificaciones tipo toast.',
+    technologies: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design', 'Web3Forms', 'SEO'],
+    githubUrl: 'https://github.com/BarretoMartin/NOMBRE_DEL_REPO',
+  },
+  {
     id: 'dotnet-abp-architecture',
     domain: 'Desarrollo de Software · .NET',
     title: 'Architecture & API Platform (.NET / ABP)',
@@ -140,7 +154,6 @@ export const PROJECTS: Project[] = [
     solution:
       'Modelado conceptual y lógico en UML con normalización estricta, implementación en MySQL mediante triggers de auditoría, vistas optimizadas y transacciones ACID.',
     technologies: ['MySQL', 'SQL', 'UML', 'Triggers', 'Vistas', 'Transacciones'],
-    githubUrl: 'https://github.com/BarretoMartin',
   },
   {
     id: 'club-management-cpp',
@@ -153,7 +166,6 @@ export const PROJECTS: Project[] = [
     solution:
       'Aplicación orientada a objetos en C++ con jerarquías de herencia, polimorfismo y un módulo dedicado de persistencia binaria directa en disco.',
     technologies: ['C++', 'OOP', 'Herencia', 'Polimorfismo', 'Persistencia en disco'],
-    githubUrl: 'https://github.com/BarretoMartin',
   },
   {
     id: 'matrix-bnf-parser',
@@ -166,7 +178,6 @@ export const PROJECTS: Project[] = [
     solution:
       'Diseño de gramática formal en notación BNF libre de ambigüedades, análisis léxico/sintáctico y construcción de un Árbol de Sintaxis Abstracta (AST).',
     technologies: ['BNF', 'AST', 'Compiladores', 'Control de Flujo', 'Parsing'],
-    githubUrl: 'https://github.com/BarretoMartin',
   },
   {
     id: 'traffic-infraction-algorithms',
@@ -179,7 +190,6 @@ export const PROJECTS: Project[] = [
     solution:
       'Sistema desarrollado sobre estructuras de datos indexadas y algoritmos eficientes de búsqueda y ordenamiento para emisión inmediata de reportes.',
     technologies: ['C++', 'Algoritmos', 'Estructuras de Datos', 'Indexación'],
-    githubUrl: 'https://github.com/BarretoMartin',
   },
 ]
 

@@ -1,11 +1,8 @@
 import { motion } from 'framer-motion'
-import { ArrowRight, Download, ExternalLink, Mail, MapPin, Phone } from 'lucide-react'
+import { ArrowRight, ExternalLink, Mail, MapPin, Phone } from 'lucide-react'
 import { PROFILE } from '../data/projects'
 
 export function Hero() {
-  const handleDownloadCV = () => {
-    window.print()
-  }
 
   return (
     <section id="perfil" className="border-b border-[#222e26] py-12 sm:py-16 lg:py-20">
@@ -49,18 +46,9 @@ export function Hero() {
 
             {/* Botones de acción */}
             <div className="no-print flex flex-wrap items-center gap-3 lg:shrink-0">
-              <button
-                type="button"
-                onClick={handleDownloadCV}
-                className="inline-flex items-center gap-2 rounded-xl bg-[#10b981] px-5 py-2.5 text-sm font-semibold text-[#0c100d] transition-colors hover:bg-[#34d399]"
-              >
-                <Download className="h-4 w-4" />
-                <span>Descargar CV</span>
-              </button>
-
               <a
                 href="#proyectos"
-                className="inline-flex items-center gap-2 rounded-xl border border-[#222e26] bg-[#171f1a] px-4 py-2.5 text-sm font-semibold text-[#f3f6f4] transition-colors hover:border-[#10b981]/50 hover:text-[#10b981]"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#10b981] px-5 py-2.5 text-sm font-semibold text-[#0c100d] transition-colors hover:bg-[#34d399]"
               >
                 <span>Ver Proyectos</span>
                 <ArrowRight className="h-4 w-4" />
@@ -107,7 +95,7 @@ export function Hero() {
             <h2 className="text-xs font-semibold uppercase tracking-widest text-[#10b981]">
               Resumen Ejecutivo
             </h2>
-            <p className="mt-2.5 max-w-4xl text-base leading-relaxed text-[#d3dbd6]">
+            <p className="mt-2.5 text-center text-base leading-relaxed text-[#d3dbd6]">
               {PROFILE.executiveSummary}
             </p>
           </div>
