@@ -16,21 +16,12 @@ export function Hero() {
           {/* Encabezado estilo CV Ejecutivo */}
           <div className="flex flex-col gap-6 lg:flex-row lg:items-start lg:justify-between">
             <div className="flex flex-col gap-5 sm:flex-row sm:items-center">
-              {/* Avatar limpio */}
-              <div className="relative flex h-24 w-24 shrink-0 items-center justify-center rounded-2xl border border-[#10b981]/30 bg-gradient-to-br from-[#17261e] to-[#0c100d] shadow-inner">
-                <span className="text-2xl font-extrabold tracking-tight text-[#10b981]">
-                  MB
-                </span>
-                <span
-                  title="Disponible para oportunidades"
-                  className="absolute -bottom-1 -right-1 h-4 w-4 rounded-full border-2 border-[#121814] bg-[#10b981]"
-                />
-              </div>
+
 
               <div>
                 <div className="inline-flex items-center gap-2 rounded-full border border-[#10b981]/30 bg-[#10b981]/10 px-3 py-1 text-xs font-semibold text-[#34d399]">
                   <span className="h-1.5 w-1.5 rounded-full bg-[#10b981]" />
-                  Curriculum Vitae · Software &amp; Systems Engineering
+                  Curriculum Vitae · Systems Engineering
                 </div>
 
                 <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-[#f3f6f4] sm:text-4xl lg:text-5xl">
@@ -95,7 +86,7 @@ export function Hero() {
             <h2 className="text-xs font-semibold uppercase tracking-widest text-[#10b981]">
               Resumen Ejecutivo
             </h2>
-            <p className="mt-2.5 text-center text-base leading-relaxed text-[#d3dbd6]">
+            <p className="mt-2.5 text-left text-base leading-relaxed text-[#d3dbd6]">
               {PROFILE.executiveSummary}
             </p>
           </div>

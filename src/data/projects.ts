@@ -84,24 +84,13 @@ export const TIMELINE_ENTRIES: TimelineEntry[] = [
   {
     id: 'ferreteria-barreto',
     type: 'experience',
-    title: 'Atención al cliente y asesoramiento técnico',
-    organization: 'Ferretería Barreto',
-    period: '2023 — 2025',
-    badge: 'Experiencia Laboral',
-    description:
-      'Asesoramiento técnico especializado en herramientas, materiales eléctricos y componentes mecánicos. Diagnóstico de necesidades del cliente y gestión operativa diaria.',
-    highlights: ['Asesoramiento Técnico', 'Resolución de Consultas', 'Gestión de Stock'],
-  },
-  {
-    id: 'metalurgica-barreto',
-    type: 'experience',
-    title: 'Auxiliar metalúrgico y procesos de producción',
+    title: 'Auxiliar metalúrgico y atención al cliente',
     organization: 'Metalúrgica Barreto',
-    period: '2023 — 2025',
+    period: '2023 — 2026',
     badge: 'Experiencia Laboral',
     description:
-      'Colaboración directa en procesos de manufactura metalúrgica, control dimensional, interpretación de planos técnicos y optimización de flujos de trabajo en planta.',
-    highlights: ['Procesos Productivos', 'Control Dimensional', 'Trabajo en Equipo'],
+      'Colaboración directa en procesos de manufactura metalúrgica y optimización de flujos de trabajo en planta. Diagnóstico de necesidades del cliente y gestión operativa diaria.',
+    highlights: ['Asesoramiento Técnico', 'Resolución de Consultas', 'Gestión de Stock', 'Trabajo en Equipo'],
   },
   {
     id: 'eet-n1',
@@ -178,18 +167,6 @@ export const PROJECTS: Project[] = [
     solution:
       'Diseño de gramática formal en notación BNF libre de ambigüedades, análisis léxico/sintáctico y construcción de un Árbol de Sintaxis Abstracta (AST).',
     technologies: ['BNF', 'AST', 'Compiladores', 'Control de Flujo', 'Parsing'],
-  },
-  {
-    id: 'traffic-infraction-algorithms',
-    domain: 'Algoritmos · Estructuras',
-    title: 'Traffic Infraction System',
-    category: 'Bases de Datos',
-    year: '2023',
-    problem:
-      'Consultar rápidamente infracciones acumuladas y ordenar registros de conductores frente a un volumen creciente de actas viales.',
-    solution:
-      'Sistema desarrollado sobre estructuras de datos indexadas y algoritmos eficientes de búsqueda y ordenamiento para emisión inmediata de reportes.',
-    technologies: ['C++', 'Algoritmos', 'Estructuras de Datos', 'Indexación'],
   },
 ]
 

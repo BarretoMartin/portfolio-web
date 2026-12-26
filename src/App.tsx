@@ -25,7 +25,7 @@ export function App() {
             © 2026 {PROFILE.fullName} · {PROFILE.location}
           </span>
           <span className="text-[#10b981]">
-            Software Engineer Resume · UTN Ingeniería en Sistemas
+            Systems Engineer Resume · UTN Ingeniería en Sistemas
           </span>
         </div>
       </footer>
