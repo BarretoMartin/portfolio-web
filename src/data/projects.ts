@@ -117,7 +117,7 @@ export const PROJECTS: Project[] = [
     solution:
       'Diseño y desarrollo de una landing page responsiva con arquitectura Bento Grid, optimización SEO/Open Graph, animaciones suaves en scroll, mapa embebido de Google Maps y formulario de contacto asíncrono integrado con Web3Forms y notificaciones tipo toast.',
     technologies: ['HTML5', 'CSS3', 'JavaScript', 'Responsive Design', 'Web3Forms', 'SEO'],
-    githubUrl: 'https://github.com/BarretoMartin/NOMBRE_DEL_REPO',
+    githubUrl: 'https://github.com/BarretoMartin/metalurgica-barreto-web',
   },
   {
     id: 'dotnet-abp-architecture',
@@ -130,7 +130,7 @@ export const PROJECTS: Project[] = [
     solution:
       'Implementación por capas aplicando Domain-Driven Design (DDD) sobre .NET 8 y ABP Framework, con Entity Framework Core sobre SQL Server y contratos documentados en Swagger.',
     technologies: ['.NET 8', 'C#', 'ABP Framework', 'DDD', 'EF Core', 'SQL Server', 'Swagger'],
-    githubUrl: 'https://github.com/BarretoMartin',
+    githubUrl: 'https://github.com/Bepis-SA/App',
   },
   {
     id: 'mysql-relational-engine',
